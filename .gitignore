@@ -1,0 +1,8 @@
+node_modules
+dist
+.superpowers/
+*.local
+*.tsbuildinfo
+# private planning notes and local tooling — kept on this machine only
+docs/superpowers/
+.claude/
